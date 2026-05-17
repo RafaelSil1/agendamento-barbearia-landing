@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagem/barber.png" type="image/x-icon">
+    <link rel="stylesheet" href="style02.css">
+    <link rel="stylesheet" href="responsividade02.css">
+    <title>Agendamento</title>
+</head>
+
+<body>
+    <section class="banner-two">
+
+        <img src="imagem/imagem_banner2.jpg" alt="imagem do banner de um estabelecimento de barbearia">
+
+        <div class="title-main">
+
+            <h2>For men</h2>
+            <h1>Barbearia</h1>
+            <hr>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+        
+        <div class="menu-container">
+        
+        <div id="form-container">
+            <h1 class="menu-title">Escolha o Serviço Desejado</h1>
+            
+            <div id="error-message" class="error-text"></div>
+
+            <form class="services-form" id="barber-form">
+                
+                <div class="services-list">
+                    <label class="service-option">
+                        <span>Corte</span>
+                        <input type="checkbox" name="service" value="Corte">
+                        <span class="custom-checkbox"></span>
+                    </label>
+
+                    <label class="service-option">
+                        <span>Barba</span>
+                        <input type="checkbox" name="service" value="Barba">
+                        <span class="custom-checkbox"></span>
+                    </label>
+
+                    <label class="service-option">
+                        <span>Corte + Barba</span>
+                        <input type="checkbox" name="service" value="Corte + Barba">
+                        <span class="custom-checkbox"></span>
+                    </label>
+
+                    <label class="service-option">
+                        <span>Sobrancelha</span>
+                        <input type="checkbox" name="service" value="Sobrancelha">
+                        <span class="custom-checkbox"></span>
+                    </label>
+
+                    <label class="service-option">
+                        <span>Progressiva</span>
+                        <input type="checkbox" name="service" value="Progressiva">
+                        <span class="custom-checkbox"></span>
+                    </label>
+
+                    <label class="service-option">
+                        <span>Luzes</span>
+                        <input type="checkbox" name="service" value="Luzes">
+                        <span class="custom-checkbox"></span>
+                    </label>
+                </div>
+
+                <div class="client-info-section" id="client-info-fields">
+                    <h2 class="section-title">Seus Dados de Contato</h2>
+                    
+                    <div class="input-group">
+                        <label for="client-name">Seu Nome Completo:</label>
+                        <input type="text" id="client-name" class="input-field" placeholder="Ex: João Silva">
+                    </div>
+
+                    <div class="datetime-row">
+                        <div class="input-group">
+                            <label for="appointment-date">Data:</label>
+                            <input type="date" id="appointment-date" class="input-field">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="appointment-time">Horário:</label>
+                            <input type="time" id="appointment-time" class="input-field">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="client-phone">Número de Telefone / WhatsApp:</label>
+                        <input type="tel" id="client-phone" class="input-field" placeholder="Ex: (11) 99999-9999">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-confirmar">Confirmar</button>
+            </form>
+        </div>
+
+        <div id="success-container">
+            <div class="success-icon">
+                <div class="checkmark"></div>
+            </div>
+            <h2 class="success-title">Agendamento Confirmado!</h2>
+            <p style="color: #ffffff; text-align: center;">Obrigado! Seus dados foram salvos.</p>
+            
+            <div class="summary-box" id="appointment-summary"></div>
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- seção do rodapé -->
+    <footer class="footer-website">
+
+        <div class="logo-text">
+            <h3>FOR MEN</h3>
+            <p>Muito mais que um corte, uma identidade.</p>
+        </div>
+
+        <div class="option">
+
+            <h3>Nosso Serviços</h3>
+
+            <ul>
+                <li><a href="">Corte De Cabelo</a></li>
+                <li><a href="">Barba</a></li>
+                <li><a href="">Corte + Barba</a></li>
+            </ul>
+
+        </div>
+
+        <div class="contact">
+
+            <h3>Contatos</h3>
+
+            <p>Vila Mariana, Rua Lenin 65</p>
+
+            <p>+55 (11) 958312804</p>
+
+            <p>barbearia@formen.com</p>
+
+        </div>
+
+        <div class="opening-hours">
+
+            <h3>Horário de Funcionamento</h3>
+
+            <p>De segunda a sexta, das 9h ás 23h.</p>
+
+            <p>Sexta a domingo, das 9h ás 1h da manhã</p>
+
+            <p>Almoço, das 13h ás 14h.</p>
+
+        </div>
+
+        <div class="website-menu">
+
+            <h3>Menu do site</h3>
+
+            <ul>
+                <li><a href="index.html">Voltar ao Inicio</a></li>
+            </ul>
+
+        </div>
+
+    </footer>
+
+    <script src="javaScript.js"></script>
+
+</body>
+
+</html>
